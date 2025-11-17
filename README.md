@@ -1,0 +1,2 @@
+# blogs
+thoughts for sharing
